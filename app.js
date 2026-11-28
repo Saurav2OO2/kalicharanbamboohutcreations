@@ -2,7 +2,8 @@ const phone = "918287160810";
 const email = "rohitgihar9175@gmail.com";
 const baseMessage = "Hello Rohit ji, I found Kalicharan Bamboohut Creations online. I would like to enquire about your bamboo houses / chicks / mud houses / modular kitchens. Please share details.";
 const whatsapp = `https://wa.me/${phone}?text=${encodeURIComponent(baseMessage)}`;
-const imagePath = (path) => `/${path}`;
+const BASE_PATH = "/kalicharanbamboohutcreations/";
+const imagePath = (path) => `${BASE_PATH}${path}`;
 
 const services = [
   {
